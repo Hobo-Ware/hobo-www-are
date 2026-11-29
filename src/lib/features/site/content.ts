@@ -195,5 +195,15 @@ export const PROJECTS: Project[] = [
 		schemaType: 'WebApplication',
 		line: m.project_brute_line,
 		story: m.inv_brute
+	},
+	{
+		id: 'boopbox',
+		name: 'boopbox',
+		href: 'https://boopbox.hoboware.dev',
+		host: 'boopbox.hoboware.dev',
+		icon: 'projects/boopbox-128.webp',
+		schemaType: 'SoftwareApplication',
+		line: m.project_boopbox_line,
+		story: m.inv_boopbox
 	}
 ];
