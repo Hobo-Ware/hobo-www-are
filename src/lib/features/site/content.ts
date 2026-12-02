@@ -185,5 +185,15 @@ export const PROJECTS: Project[] = [
 		schemaType: 'SoftwareApplication',
 		line: m.project_theparentapp_line,
 		story: m.inv_theparentapp
+	},
+	{
+		id: 'brute',
+		name: 'BRUTE',
+		href: 'https://brute.hoboware.dev',
+		host: 'brute.hoboware.dev',
+		icon: 'projects/brute-128.webp',
+		schemaType: 'WebApplication',
+		line: m.project_brute_line,
+		story: m.inv_brute
 	}
 ];
