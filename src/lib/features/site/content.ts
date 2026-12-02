@@ -175,5 +175,15 @@ export const PROJECTS: Project[] = [
 		schemaType: 'SoftwareApplication',
 		line: m.project_tidewatch_line,
 		story: m.inv_tidewatch
+	},
+	{
+		id: 'theparentapp',
+		name: 'The Parent App',
+		href: 'https://theparentapp.hoboware.dev',
+		host: 'theparentapp.hoboware.dev',
+		icon: 'projects/theparentapp-128.webp',
+		schemaType: 'SoftwareApplication',
+		line: m.project_theparentapp_line,
+		story: m.inv_theparentapp
 	}
 ];
