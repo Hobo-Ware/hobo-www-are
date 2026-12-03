@@ -22,6 +22,7 @@
 		list-style: none;
 		margin: 32px 0 0;
 		padding: 10px 0 40px;
+		flex-wrap: wrap;
 		gap: clamp(28px, 4vw, 52px);
 	}
 	.minor-deal > li {
